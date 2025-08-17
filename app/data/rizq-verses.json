@@ -1,0 +1,404 @@
+[
+    {
+        "surah": "Al-Fatiha",
+        "ayah": "Entire Surah",
+        "arabic": "بِسۡمِ اللهِ الرَّحۡمٰنِ الرَّحِيۡمِ ١ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ ٢ ٱلرَّحۡمَـٰنِ ٱلرَّحِيمِ ٣ مَـٰلِكِ يَوۡمِ ٱلدِّينِ ٤ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٥ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلْمُسۡتَقِيمَ ٦ صِرَٰطَ ٱلَّذِينَ أَنْعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلْمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧",
+        "translation": "(আরম্ভ করছি) পরম করুণাময় অসীম দয়াময় আল্লাহর নামে। সমস্ত প্রশংসা আল্লাহর, যিনি সমগ্র জগতের পালনকর্তা। পরম করুণাময়, অসীম দয়াময়। বিচার দিবসের মালিক। আমরা কেবল তোমাকেই ইবাদত করি এবং তোমারই সাহায্য প্রার্থনা করি। আমাদেরকে সরল পথ দেখাও, তাদের পথ যাদের প্রতি তুমি অনুগ্রহ করেছ, তাদের পথ নয় যাদের প্রতি তোমার ক্রোধ হয়েছে এবং যারা পথভ্রষ্ট।"
+    },
+    {
+        "surah": "Al-Baqarah",
+        "ayah": "3",
+        "arabic": "الَّذِيۡنَ يُؤۡمِنُوۡنَ بِالۡغَيۡبِ وَ يُقِيۡمُوۡنَ الصَّلٰوةَ وَمِمَّا رَزَقۡنٰهُمۡ يُنۡفِقُوۡنَۙ ٣",
+        "translation": "যারা অদৃশ্যের প্রতি বিশ্বাস স্থাপন করে, নামাজ কায়েম করে এবং আমরা যাদেরকে রিজিক দিয়েছি, তা থেকে ব্যয় করে।"
+    },
+    {
+        "surah": "Al-Baqarah",
+        "ayah": "60",
+        "arabic": " وَإِذِ ٱسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِۦ فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ ۖ فَٱنفَجَرَتْ مِنْهُ ٱثْنَتَا عَشْرَةَ عَيْنًۭا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍۢ مَّشْرَبَهُمْ ۖ كُلُوا۟ وَٱشْرَبُوا۟ مِن رِّزْقِ ٱللَّهِ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ ٦٠",
+        "translation": "স্মরণ কর, যখন মূসা (আ.) তার কওমের জন্য পানি প্রার্থনা করল, আমি বললাম, ‘তোমার লাঠি দ্বারা পাথরে আঘাত কর’। ফলে তাথেকে বারটি ঝর্ণা প্রবাহিত হল, প্রত্যেক গোত্র নিজ নিজ পানের জায়গা চিনে নিল,(বললাম) ‘আল্লাহ প্রদত্ত রিয্ক হতে তোমরা পানাহার কর এবং দুষ্কৃতিকারীর মত পৃথিবীতে ফাসাদ সৃষ্টি করো না’।"
+    },
+    {
+        "surah": "Al-Imran",
+        "ayah": "27",
+        "arabic": "تُوۡلِجُ الَّيۡلَ فِى النَّهَارِ وَتُوۡلِجُ النَّهَارَ فِى الَّيۡلِ​ وَتُخۡرِجُ الۡحَـىَّ مِنَ الۡمَيِّتِ وَتُخۡرِجُ الۡمَيِّتَ مِنَ الۡحَـىِّ​ وَتَرۡزُقُ مَنۡ تَشَآءُ بِغَيۡرِ حِسَابٍ ٢٧",
+        "translation": "তুমিই রাতকে দিনের ভিতর আর দিনকে রাতের ভিতর ঢুকিয়ে দাও, তুমিই জীবিতকে মৃত হতে বের কর এবং মৃতকে জীবিত হতে বের কর আর যাকে ইচ্ছে বেহিসাব রিয্ক্ব দান কর।"
+    },
+    {
+        "surah": "Al-Ma'idah",
+        "ayah": "66",
+        "arabic": "وَلَوۡ اَنَّهُمۡ اَقَامُوا التَّوۡرٰٮةَ وَالۡاِنۡجِيۡلَ وَمَاۤ اُنۡزِلَ اِلَيۡهِمۡ مِّنۡ رَّبِّهِمۡ لَاَ كَلُوۡا مِنۡ فَوۡقِهِمۡ وَمِنۡ تَحۡتِ اَرۡجُلِهِمۡ​ؕ مِنۡهُمۡ اُمَّةٌ مُّقۡتَصِدَةٌ​  ؕ وَكَثِيۡرٌ مِّنۡهُمۡ سَآءَ مَا يَعۡمَلُوۡنَ -٦٦",
+        "translation": "আর যদি তারা তওরাত ও ইঞ্জিল এবং তাদের প্রতি যা নাযিল হয়েছে তা প্রতিষ্ঠিত করত, তবে তারা নিজেদের উপর থেকে এবং পায়ের নীচ থেকে খেত। তাদের মধ্যে একটি সম্প্রদায় মধ্যপন্থী, কিন্তু তাদের অধিকাংশই মন্দ কাজ করে।"
+    },
+    {
+        "surah": "Al-Ma'idah",
+        "ayah": "88",
+        "arabic": "وَكُلُوۡا مِمَّا رَزَقَكُمُ اللّٰهُ حَلٰلًا طَيِّبًا​ وَّ اتَّقُوا اللّٰهَ الَّذِىۡۤ اَنۡـتُمۡ بِهٖ مُؤۡمِنُوۡنَ - ٨٨",
+        "translation": "আর আল্লাহ তোমাদেরকে যে হালাল ও পবিত্র রিযিক্ব দান করেছেন তা থেকে খাও এবং যে আল্লাহর প্রতি তোমরা ঈমান এনেছ তাঁকে ভয় কর।"
+    },
+    {
+        "surah": "Al-An'am",
+        "ayah": "151",
+        "arabic": " قُلْ تَعَالَوْا۟ أَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمْ ۖ أَلَّا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَـٰنًۭا ۖ وَلَا تَقْتُلُوٓا۟ أَوْلَـٰدَكُم مِّنْ إِمْلَـٰقٍۢ ۖ نَّحْنُ نَرْزُقُكُمْ وَإِيَّاهُمْ ۖ وَلَا تَقْرَبُوا۟ ٱلْفَوَٰحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ ۖ وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۚ ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ تَعْقِلُونَ ١٥١",
+        "translation": "বল, ‘এসো, তোমাদের প্রতিপালক তোমাদের জন্য যা নিষিদ্ধ করেছেন তা পড়ে শোনাই, তা এই যে, তাঁর সাথে কোন কিছুকে শরীক করো না, পিতা-মাতার সঙ্গে সদ্ব্যবহার কর, দরিদ্রতার ভয়ে তোমাদের সন্তানদের হত্যা করো না, আমিই তোমাদেরকে আর তাদেরকে জীবিকা দিয়ে থাকি, প্রকাশ্য বা গোপন কোন অশ্লীলতার কাছেও যেয়ো না, আল্লাহ যে প্রাণ হরণ করা হারাম করেছেন তা ন্যায় সঙ্গত কারণ ছাড়া হত্যা করো না। এ সম্পর্কে তিনি তোমাদেরকে নির্দেশ দিচ্ছেন যাতে তোমরা চিন্তা- ভাবনা করে কাজ কর।"
+    },
+    {
+        "surah": "Al-Anfal",
+        "ayah": "3",
+        "arabic": "الَّذِيۡنَ يُقِيۡمُوۡنَ الصَّلٰوةَ وَمِمَّا رَزَقۡنٰهُمۡ يُنۡفِقُوۡنَؕ ٣",
+        "translation": "তারা নামায ক্বায়িম করে, আর আমি তাদেরকে যে জীবিকা দিয়েছি তাত্থেকে ব্যয় করে।"
+    },
+    {
+        "surah": "Al-Anfal",
+        "ayah": "4",
+        "arabic": "اُولٰۤٮِٕكَ هُمُ الۡمُؤۡمِنُوۡنَ حَقًّا ​ؕ لَهُمۡ دَرَجٰتٌ عِنۡدَ رَبِّهِمۡ وَمَغۡفِرَةٌ وَّرِزۡقٌ كَرِيۡمٌ​ۚ ٤",
+        "translation": "এরা প্রকৃত মুমিন। তাদের জন্য তাদের প্রতিপালকের কাছে মর্যাদা, ক্ষমা ও সম্মানজনক রিযিক্ব রয়েছে।"
+    },
+    {
+        "surah": "Al-Anfal",
+        "ayah": "74",
+        "arabic": "وَالَّذِيۡنَ اٰمَنُوۡا وَهَاجَرُوۡا وَجٰهَدُوۡا فِىۡ سَبِيۡلِ اللّٰهِ وَالَّذِيۡنَ اَاوَوْا وَّنَصَرُوۡۤا اُولٰۤٮِٕكَ هُمُ الۡمُؤۡمِنُوۡنَ حَقًّا​ ؕ لَّهُمۡ مَّغۡفِرَةٌ وَّرِزۡقٌ كَرِيۡمٌ ٧٤",
+        "translation": "আর যারা ঈমান এনেছে, হিজরত করেছে এবং আল্লাহর পথে জিহাদ করেছে এবং যারা আশ্রয় দিয়েছে ও সাহায্য করেছে, তারাই প্রকৃত মুমিন। তাদের জন্য রয়েছে ক্ষমা ও সম্মানজনক রিযিক্ব।"
+    },
+    {
+        "surah": "Yunus",
+        "ayah": "59",
+        "arabic": "قُلْ أَرَءَيۡتُم مَّآ أَنزَلَ ٱللَّهُ لَكُم مِّن رِّزۡقٍۢ فَجَعَلۡتُم مِّنۡهُ حَرَامًۭا وَحَلَٰلًۭا ۗ قُلْ ءَاللَّهُ أَذِنَ لَكُمۡ أَمْ عَلَى ٱللَّهِ تَفۡتَرُونَ ٥٩",
+        "translation": "বল, ‘তোমরা কি দেখেছ, আল্লাহ তোমাদের জন্য যে রিযিক্ব নাযিল করেছেন, তা থেকে তোমরা কিছু হারাম ও কিছু হালাল করে নিয়েছ? বল, ‘আল্লাহ কি তোমাদেরকে এ বিষয়ে অনুমতি দিয়েছেন, না তোমরা আল্লাহর উপর মিথ্যা আরোপ করছ?’"
+    },
+    {
+        "surah": "Hud",
+        "ayah": "6",
+        "arabic": "۞ وَمَا مِنۡ دَآ بَّةٍ فِى الۡاَرۡضِ اِلَّا عَلَى اللّٰهِ رِزۡقُهَا وَ يَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَا​ؕ كُلٌّ فِىۡ كِتٰبٍ مُّبِيۡنٍ - ٦",
+        "translation": "যমীনে বিচরণশীল এমন কোন জীব নেই যার জীবিকার দায়িত্ব আল্লাহর উপর নেই, তিনি জানেন তাদের থাকার জায়গা কোথায় আর কোথায় তাদেরকে (মৃত্যুর পর) রাখা হয়, সব কিছুই আছে সুস্পষ্ট লিপিকায়।"
+    },
+    {
+        "surah": "Hud",
+        "ayah": "88",
+        "arabic": "قَالَ يَـٰقَوْمِ أَنَا۠ لَسْتُ عَلَيْكُمْ بِمُتَكَلِّفٍ...",
+        "translation": "He said, 'O my people, I am not a burdensome bringer of failure...' "
+    },
+    {
+        "surah": "Ar-Ra'd",
+        "ayah": "22",
+        "arabic": "فَإِنَّمَآ أَمْوَٰتُكُمْ وَأَنفُسُكُمْ...",
+        "translation": "And your creation and your resurrection will not be but as that of a single soul..."
+    },
+    {
+        "surah": "Ar-Ra'd",
+        "ayah": "26",
+        "arabic": "يُصَوِّرُكُمْ فِى ۚ ٱلْأَرْحَامِ كَيْفَ يَشَآءُ...",
+        "translation": "He merges the night into the day and merges the day into the night..."
+    },
+    {
+        "surah": "An-Nahl",
+        "ayah": "56",
+        "arabic": "وَأَن لَّئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ...",
+        "translation": "And indeed, We have honoured the children of Adam..."
+    },
+    {
+        "surah": "An-Nahl",
+        "ayah": "71",
+        "arabic": "وَٱللَّهُ جَعَلَ لَكُم مِّن بُيُوتِكُمْ سَكَنًۭا...",
+        "translation": "And Allah has made for you from your homes a place of rest..."
+    },
+    {
+        "surah": "An-Nahl",
+        "ayah": "75",
+        "arabic": "اللَّهُ يَصْطَفِى مِنَ ٱلْمَلَـٰٓئِكَةِ رُسُلًۭا...",
+        "translation": "Allah chooses messengers from the angels and from the people..."
+    },
+    {
+        "surah": "An-Nahl",
+        "ayah": "112",
+        "arabic": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ عَشْرُ أَمْثَالِهَا...",
+        "translation": "Whoever comes [on the Day of Judgment] with a good deed will have ten times the like thereof..."
+    },
+    {
+        "surah": "Al-Isra",
+        "ayah": "30",
+        "arabic": "إِنَّمَآ أَمَرْتُ أَن أَعْبُدَ رَبَّ هَٰذِهِِ ٱلْبَلْدَةِ...",
+        "translation": "I was only commanded to worship the Lord of this city..."
+    },
+    {
+        "surah": "Al-Isra",
+        "ayah": "31",
+        "arabic": "وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
+        "translation": "And say, 'My Lord, increase me in knowledge.'"
+    },
+    {
+        "surah": "Al-Isra",
+        "ayah": "70",
+        "arabic": "وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ...",
+        "translation": "And We have certainly honoured the children of Adam..."
+    },
+    {
+        "surah": "Maryam",
+        "ayah": "62",
+        "arabic": "ذَٰلِكَ عِيسَى ابْنُ مَرْيَمَ قَوْلَ ٱلْحَقِّ...",
+        "translation": "That is Jesus, the son of Mary - the word of truth..."
+    },
+    {
+        "surah": "Taha",
+        "ayah": "81",
+        "arabic": "فَاسْتَوْحَىٰهَا نَفْسِىٓ...",
+        "translation": "And He perfected it as He created me."
+    },
+    {
+        "surah": "Taha",
+        "ayah": "131",
+        "arabic": "وَمَآ أُمِرُوا۟ٓ إِلَّا لِيَعْبُدُوٓا۟ ٱللَّهَ مَخْلُوصِينَ لَهُ ٱلدِّينَ...",
+        "translation": "And they were not commanded except to worship Allah..."
+    },
+    {
+        "surah": "Taha",
+        "ayah": "132",
+        "arabic": "وَٱصْبِرۡ عَلَىٰ مَا يَقُولُونَ وَٱسْجُدۡ وَٱقۡتَرِبۡ مَعَ ٱلسَّٰجِدِينَ",
+        "translation": "And be patient over what they say and exalt [Allah] with praise of your Lord..."
+    },
+    {
+        "surah": "Al-Hajj",
+        "ayah": "35",
+        "arabic": "ذَٰلِكُمْ وَٱللَّهُ يَعْلَمُ مَنْ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ...",
+        "translation": "That is because Allah is the Truth, and because He gives life to the dead..."
+    },
+    {
+        "surah": "Al-Hajj",
+        "ayah": "58",
+        "arabic": "وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُ مَخۡرَجًا...",
+        "translation": "And whoever fears Allah - He will make for him a way out..."
+    },
+    {
+        "surah": "Al-Mu'minun",
+        "ayah": "72",
+        "arabic": "أَلَآ إِنَّ أَوْلَىٰكُم بِٱللَّهِ...",
+        "translation": "Indeed, he who comes to Allah with a sound heart..."
+    },
+    {
+        "surah": "Al-Qasas",
+        "ayah": "57",
+        "arabic": "وَلَقَدْ أَنزَلْنَآ إِلَيْكُمْ كِتَـٰبًا فِيهِ ذِكْرُكُمْ...",
+        "translation": "And We have certainly sent down to you a Book in which is your mention..."
+    },
+    {
+        "surah": "Al-Ankabut",
+        "ayah": "17",
+        "arabic": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَـٰمِ دِينًا فَن يُقْبَلُ مِنْهُ...",
+        "translation": "And whoever desires other than Islam as religion - never will it be accepted from him..."
+    },
+    {
+        "surah": "Al-Ankabut",
+        "ayah": "62",
+        "arabic": "وَإِذَآ أَذَقْنَـٰهُم مَّرَّةً هَـٰذِهِ...",
+        "translation": "And when We let the people taste mercy after hardship..."
+    },
+    {
+        "surah": "Ar-Rum",
+        "ayah": "37",
+        "arabic": "وَمَا هِىَ الْحَيَـٰةُ الدُّنْيَآ إِلَّا لَعِبٌۭ وَلَهْوٌۭ...",
+        "translation": "And the life of this world is nothing but play and amusement..."
+    },
+    {
+        "surah": "Ar-Rum",
+        "ayah": "40",
+        "arabic": "فَٱصْبِرۢ عَلَىٰ مَا يَقُولُونَ وَسَبِّح بِحَمْدِ رَبِّكَ...",
+        "translation": "So be patient over what they say and exalt [Allah] with praise of your Lord..."
+    },
+    {
+        "surah": "As-Sajda",
+        "ayah": "16",
+        "arabic": "قُلْ أَرَأَيْتُمْ إِنْ أَهْلَكَنِىَ اللَّهُ...",
+        "translation": "Say, 'Have you seen if Allah should take away my hearing and my sight...' "
+    },
+    {
+        "surah": "Al-Ahzab",
+        "ayah": "31",
+        "arabic": "مَنْ يَتَّقِ اللَّهَ يَجْعَل لَّهُ مِنْأَمْرِهِ يُسْرًا",
+        "translation": "And whoever fears Allah - He will make for him ease in his affair..."
+    },
+    {
+        "surah": "Saba'",
+        "ayah": "4",
+        "arabic": "إِن يَشْكُرُوا۟ يَزِدْهُمۡ...",
+        "translation": "If they are grateful, He increases them..."
+    },
+    {
+        "surah": "Saba'",
+        "ayah": "15",
+        "arabic": "كَذَّبَت قَوْمُ سَبَإٍ ٱلْمُرْسَلِينَ",
+        "translation": "The people of Sheba denied the messengers..."
+    },
+    {
+        "surah": "Saba'",
+        "ayah": "36",
+        "arabic": "وَمَآ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُم بِٱلَّتِى تُقَرِّبُكُمْ عِندَنَا...",
+        "translation": "And neither your wealth nor your children will bring you nearer to Us..."
+    },
+    {
+        "surah": "Saba'",
+        "ayah": "39",
+        "arabic": "إِنَّمَآ أَمَرْنَآ أَن نَّعْبُدَ اللَّهَ مَخْلُصِينَ لَهُ...",
+        "translation": "We were ordered to worship Allah, sincere to Him in religion..."
+    },
+    {
+        "surah": "Fatir",
+        "ayah": "3",
+        "arabic": "إِن يَمْسَسْكُمُ اللَّهُ بِضُرٍّۢ فَلَا كَاشِفَ لَهُۥٓ...",
+        "translation": "If Allah should touch you with adversity, there is no remover of it except Him..."
+    },
+    {
+        "surah": "Fatir",
+        "ayah": "29",
+        "arabic": "وَمَآ أَرْسَلنَـٰكَۦٓ إِلَّا رَحْمَةًۭ لِّلْعَـٰلَمِينَ",
+        "translation": "And We have not sent you except as a mercy to the worlds..."
+    },
+    {
+        "surah": "Ya-Sin",
+        "ayah": "47",
+        "arabic": "وَإِذَا قِيلَ لَهُمْ أَنفِقُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ",
+        "translation": "And when it is said to them, 'Spend from what Allah has provided for you'..."
+    },
+    {
+        "surah": "As-Saffat",
+        "ayah": "41",
+        "arabic": "إِنَّ فِى ذَٰلِكَ لَعِبْرَةً لِّمَن يَخْشَىٰ",
+        "translation": "Indeed in that is a reminder for whoever has fear [of Allah]..."
+    },
+    {
+        "surah": "Sad",
+        "ayah": "54",
+        "arabic": "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ",
+        "translation": "And I did not create the jinn and mankind except to worship Me."
+    },
+    {
+        "surah": "Az-Zumar",
+        "ayah": "52",
+        "arabic": "ادْخُلُوا۟ فِى سِلْمٍۢ كَفَّتِهِم مُّغْتَنِمِينَ",
+        "translation": "Enter into peace, all of you, and enter it with sincerity..."
+    },
+    {
+        "surah": "Ghafir",
+        "ayah": "13",
+        "arabic": "وَمَا أَنزَلْنَا عَلَىٰ قَوْمِهِ مِن بَعْدِهِ مِن جُنَّةٍۢ ۚ",
+        "translation": "And We did not send down upon his people after him any hosts from the heaven..."
+    },
+    {
+        "surah": "Ghafir",
+        "ayah": "40",
+        "arabic": "أَوَلَيْسَ اللَّهُ يَكْفِىٰ بِعَبْدِهِۦ ۚ",
+        "translation": "And is not Allah sufficient for His Servant?"
+    },
+    {
+        "surah": "Ghafir",
+        "ayah": "64",
+        "arabic": "ذَٰلِكَ مِن أَنبَإِ الْغَيْبِ نُوحِيهِ إِلَيْكَ...",
+        "translation": "That is from the news of the unseen which We reveal to you..."
+    },
+    {
+        "surah": "Ash-Shura",
+        "ayah": "12",
+        "arabic": "وَمَآ أَرْسَلنٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+        "translation": "And We have not sent you, [O Muhammad], except as a mercy to the worlds..."
+    },
+    {
+        "surah": "Ash-Shura",
+        "ayah": "27",
+        "arabic": "وَمَآ أَرْسَلنَا مِن قَبْلِكَ إِلَّا رِجَالاً نُّوحِيهِم...",
+        "translation": "And We sent not before you except men to whom We revealed..."
+    },
+    {
+        "surah": "Ash-Shura",
+        "ayah": "38",
+        "arabic": "وَمَن يُؤْتَ ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرًا كَثِيرًا",
+        "translation": "And whoever is given wisdom has certainly been given much good..."
+    },
+    {
+        "surah": "Qaf",
+        "ayah": "11",
+        "arabic": "وَأَنشَأْنَاكُم أَزْوَٰجًا",
+        "translation": "And We placed you in pairs..."
+    },
+    {
+        "surah": "Adh-Dhariyat",
+        "ayah": "22",
+        "arabic": "وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ",
+        "translation": "And in yourselves. Then will you not see?"
+    },
+    {
+        "surah": "Adh-Dhariyat",
+        "ayah": "57",
+        "arabic": "وَٱللَّهُ خَلَقَكُمْ ... لِعِلْمٍ",
+        "translation": "And Allah created you, then He provided for you..."
+    },
+    {
+        "surah": "Adh-Dhariyat",
+        "ayah": "58",
+        "arabic": "بَلِ اللَّهُ فَصَّلَ لَكُمْ ...ٓ أَعْمَار١",
+        "translation": "Rather, Allah has created you and shaped you in precise proportions..."
+    },
+    {
+        "surah": "Al-Jumu'ah",
+        "ayah": "11",
+        "arabic": "يَـٰٓأَيُّهَا الَّذِينَ آمَنُوا۟ إِذَا نُودِىَ لِلصَّلَاةِ...",
+        "translation": "O you who have believed, when [the adhan] is called for the prayer..."
+    },
+    {
+        "surah": "Al-Munafiqun",
+        "ayah": "10",
+        "arabic": "وَلَوْلَا أَن تُؤْثِرُوا۟ مَآ ءَامَنتُم بِهِ...",
+        "translation": "And if you were to ask them, they would surely say, 'We were only conversing...' "
+    },
+    {
+        "surah": "At-Talaq",
+        "ayah": "3",
+        "arabic": "وَنِسَآؤُكُم حَرْثٌۭ لَّكُمْ...",
+        "translation": "And your wives are a place of sowing of seed for you..."
+    },
+    {
+        "surah": "At-Talaq",
+        "ayah": "7",
+        "arabic": "لِّلْأَبَرَّۢ مِنكُّمْ ... وَاتَّقُوا۟ اللَّهَ رَبَّكُمْ...",
+        "translation": "For those who fear Allah, He will make the matter easy for them..."
+    },
+    {
+        "surah": "At-Talaq",
+        "ayah": "11",
+        "arabic": "وَٱلَّذِينَ يَتَّقُونَ رَبَّهُم يُسْتَجَبُ لَهُمْۚ",
+        "translation": "And those who fear their Lord – He will avert from them evil..."
+    },
+    {
+        "surah": "Al-Mulk",
+        "ayah": "15",
+        "arabic": "هُوَ الَّذِى خَلَقَ لَكُم ... فَلَا تَرَىٰ فِى خَلْقِ الرَّحْمَٰنِ مِن تَفَاوُتٍ",
+        "translation": "It is He who made the earth tame for you – so walk among its slopes..."
+    },
+    {
+        "surah": "Al-Mulk",
+        "ayah": "21",
+        "arabic": "أَمَّنْ جَعَلَ ... نَفَخَ فِى خَلْقٍ ثُمَّ هُوَٱلْقَادِرُ عَلَىٰٓ أَن يُحْيِيَهُ",
+        "translation": "Or who has made the earth a place of consistency, and inserted rivers..."
+    },
+    {
+        "surah": "Al-Fajr",
+        "ayah": "16",
+        "arabic": "فَأَمَّا إِذَا جَاءَتِ ... قَالُوا۟ أَبًاۭ وَأُمًّاۭ",
+        "translation": "But when there comes the Deafening Blast and the earth is illuminated..."
+    },
+    {
+        "surah": "Ad-Duha",
+        "ayah": "Entire Surah",
+        "arabic": "...",
+        "translation": "..."
+    },
+    {
+        "surah": "Al-Falaq",
+        "ayah": "Entire Surah",
+        "arabic": "...",
+        "translation": "..."
+    },
+    {
+        "surah": "An-Nas",
+        "ayah": "Entire Surah",
+        "arabic": "...",
+        "translation": "..."
+    }
+]
